@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaushal Movies</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #141414;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #000;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: red;
+            font-size: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .banner {
+            height: 400px;
+            background: linear-gradient(to right, #000, #333);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .banner h2 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            max-width: 500px;
+            line-height: 1.5;
+        }
+
+        .banner button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            margin-top: 20px;
+            width: 130px;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+        .movies {
+            padding: 30px 40px;
+        }
+
+        .movies h2 {
+            margin-bottom: 20px;
+        }
+
+        .movie-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .movie {
+            background-color: #252525;
+            width: 200px;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .movie:hover {
+            transform: scale(1.05);
+        }
+
+        .movie img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .movie h3 {
+            padding: 12px;
+        }
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>KAUSHAL+</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#movies">Movies</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <h2>Unlimited Movies & Shows</h2>
+
+        <p>
+            Watch your favourite movies and entertainment
+            anytime, anywhere. Enjoy unlimited entertainment!
+        </p>
+
+        <button onclick="alert('Welcome to Kaushal+!')">
+            Explore Now
+        </button>
+    </section>
+
+    <section class="movies" id="movies">
+        <h2>Popular Movies</h2>
+
+        <div class="movie-container">
+
+            <div class="movie">
+                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400" alt="Cinema">
+                <h3>Movie One</h3>
+            </div>
+
+            <div class="movie">
+                <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=400" alt="Cinema">
+                <h3>Movie Two</h3>
+            </div>
+
+            <div class="movie">
+                <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400" alt="Cinema">
+                <h3>Movie Three</h3>
+            </div>
+
+            <div class="movie">
+                <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400" alt="Cinema">
+                <h3>Movie Four</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="about">
+        <p>© 2026 Kaushal+ | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
